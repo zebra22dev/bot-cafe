@@ -1498,5 +1498,29 @@
   "vezes": 1,
   "novo": false,
   "chave": "aco cafe disco filtro inoxidavel tela"
+ },
+ {
+  "data": "2026-11-28",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira de café com pescoço de ganso, chaleira de chá de aço inoxidável, fabricante manual, moedor de feijão, copo de filtro dobrável",
+  "loja": "AliExpress",
+  "preco": 16.06,
+  "link": "https://pt.aliexpress.com/item/1005009194287021.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe cha chaleira chaleira ganso pescoco"
+ },
+ {
+  "data": "2026-11-28",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira para preparar café por gotejamento, em aço inoxidável 304, com bico de cisne e bico fino, para preparo manual de café, ideal para baristas e ",
+  "loja": "AliExpress",
+  "preco": 6.99,
+  "link": "https://pt.aliexpress.com/item/1005013341200604.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco cafe chaleira gotejamento por preparar"
  }
 ]
