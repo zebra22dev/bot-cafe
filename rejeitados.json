@@ -1508,7 +1508,7 @@
   "preco": 16.06,
   "link": "https://pt.aliexpress.com/item/1005009194287021.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe cha chaleira chaleira ganso pescoco"
  },
  {
@@ -1520,7 +1520,19 @@
   "preco": 6.99,
   "link": "https://pt.aliexpress.com/item/1005013341200604.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "aco cafe chaleira gotejamento por preparar"
+ },
+ {
+  "data": "2026-11-29",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Eletrônica",
+  "titulo": "Balança Eletrônica para Chá com Padrão de Casco de Tartaruga, Tela Sensível ao Toque, Bateria de Longa Duração, Balança para Café com Precisão de 0,1 ",
+  "loja": "AliExpress",
+  "preco": 44.19,
+  "link": "https://pt.aliexpress.com/item/1005010796564577.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "balanca casco cha eletronica padrao tartaruga"
  }
 ]
