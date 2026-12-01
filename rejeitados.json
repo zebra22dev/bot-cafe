@@ -372,14 +372,14 @@
   "chave": "aco cafe chaleira inoxidavel por preparar"
  },
  {
-  "data": "2026-11-16",
+  "data": "2026-12-01",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Aquece",
   "titulo": "Chaleira Elétrica Inox 1,8L 1000W ou 1200W Desligamento Automático - Bule Jarra Cafeteira Elétrica Aquece Água Rápido",
   "loja": "Shopee",
   "preco": 35.12,
-  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-ou-1200w-desligamento-automatico-bule-jarra-cafeteira-eletrica-aquece-agua-rapido-3216942/",
-  "vezes": 1,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-18l-1000w-ou-1200w-desligamento-automatico-bule-jarra-cafeteira-eletrica-aquece-agua-rapido-3282839/",
+  "vezes": 2,
   "novo": false,
   "chave": "1000w 1200w 8l chaleira eletrica ou"
  },
@@ -1544,7 +1544,7 @@
   "preco": 25.9,
   "link": "https://pt.aliexpress.com/item/1005008709658015.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe ceramica copo creme jarro leite"
  },
  {
@@ -1556,7 +1556,7 @@
   "preco": 2000.0,
   "link": "https://vinnicoffee.com.br/produtos/moedor-de-cafe-cunill-220v-usado/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe cunill moedor usado"
  },
  {
@@ -1568,7 +1568,7 @@
   "preco": 3920.0,
   "link": "https://vinnicoffee.com.br/produtos/maquina-koro-cafe-e-cappuccino-usada/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe cappuccino koro maquina usada"
  },
  {
@@ -1580,7 +1580,7 @@
   "preco": 22.9,
   "link": "https://pt.aliexpress.com/item/1005006689479688.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "120ml copo espresso medidor vidro ywdl"
  },
  {
@@ -1592,7 +1592,55 @@
   "preco": 280.0,
   "link": "https://www.promobit.com.br/oferta/cafeteira-eletrica-capsulas-espresso-e-lungo-110v-1400w-automatica-compacta-idali-life-3278338/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "1400w cafeteira capsulas eletrica espresso lungo"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Acessórios",
+  "titulo": "Kit de Acessórios para Espresso OANKR 51/53/58mm, Distribuidor de Auto-Gravidade, Tamper Calibrado com Mola de 30lb para Uso Doméstico de Barista",
+  "loja": "AliExpress",
+  "preco": 71.9,
+  "link": "https://pt.aliexpress.com/item/1005012095781045.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "51 53 58mm acessorios espresso oankr"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor manual Moedor de café manual portátil com mós ajustáveis para casa, viagem, espresso e pour over",
+  "loja": "AliExpress",
+  "preco": 121.59,
+  "link": "https://pt.aliexpress.com/item/1005013693313606.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe manual manual moedor moedor portatil"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual, moedor de café com manivela, moedor de café com mós de aço ajustáveis",
+  "loja": "AliExpress",
+  "preco": 381.46,
+  "link": "https://pt.aliexpress.com/item/1005013707292208.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe cafe manivela manual moedor moedor"
+ },
+ {
+  "data": "2026-12-01",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor manual Moedor de café manual C5 portátil com mós de rebarba para espresso e pour over, uso doméstico",
+  "loja": "AliExpress",
+  "preco": 470.74,
+  "link": "https://pt.aliexpress.com/item/1005013690205259.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "c5 cafe manual manual moedor moedor"
  }
 ]
