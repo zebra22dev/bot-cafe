@@ -1690,5 +1690,101 @@
   "vezes": 1,
   "novo": false,
   "chave": "alta balanca cafe mini recarregavel temporizador"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Papel",
+  "titulo": "Copo De Papel Para Bebidas Quentes 100 ml VINNI - 50 unidades",
+  "loja": "Vinni Coffee",
+  "preco": 25.0,
+  "link": "https://vinnicoffee.com.br/produtos/copo-de-papel-para-bebidas-quentes-100-ml-vinni-50-unidades/?entry_path=category",
+  "vezes": 1,
+  "novo": false,
+  "chave": "100 bebidas copo ml papel quentes"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Tampa",
+  "titulo": "Tampa Plastica Preta Para Copo De Papel 100 ml - 50 unidades",
+  "loja": "Vinni Coffee",
+  "preco": 15.0,
+  "link": "https://vinnicoffee.com.br/produtos/tampa-plastica-preta-para-copo-de-papel-100-ml-50-unidades/?entry_path=category",
+  "vezes": 1,
+  "novo": false,
+  "chave": "100 copo ml papel plastica tampa"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Distribuidor de café expresso ajustável, nivelador de 3 inclinações, compatível com portafiltros de 51/53/58mm, peça única",
+  "loja": "AliExpress",
+  "preco": 27.32,
+  "link": "https://pt.aliexpress.com/item/1005012341004640.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "ajustavel cafe distribuidor expresso inclinacoes nivelador"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agulhas",
+  "titulo": "Distribuidor de Agulhas para Espresso, Ferramenta de Distribuição de Café Espresso, Misturador de Precisão com Ímãs para Distribuição de Café",
+  "loja": "AliExpress",
+  "preco": 27.73,
+  "link": "https://pt.aliexpress.com/item/1005010809885346.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "agulhas cafe distribuicao distribuidor espresso ferramenta"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Timer",
+  "titulo": "Balança Digital de Café 3000g/0.1g com Timer, Tare Automático, Proporção de Preparo, Recarregável Tipo-C para Espresso e Café de Filtro, Balança de Co",
+  "loja": "AliExpress",
+  "preco": 120.59,
+  "link": "https://pt.aliexpress.com/item/1005012765992616.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "1g 3000g balanca cafe digital timer"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de café de vidro para preparo manual de 500ml, jarra para compartilhar café gelado, xícara de aroma de café de 200ml, ferramentas para preparo m",
+  "loja": "AliExpress",
+  "preco": 39.49,
+  "link": "https://pt.aliexpress.com/item/1005013156527791.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "500ml cafe jarra manual preparo vidro"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Borossilicato",
+  "titulo": "Cafeteira Francesa Expresso 600ML em Borossilicato Transparente para Casa e Cozinha Home & Co",
+  "loja": "WebContinental",
+  "preco": 45.68,
+  "link": "https://www.webcontinental.com.br/cafeteira-francesa-expresso-600ml-borossilicato-transparente-para-cozinha-e-mesa-posta-home-e-co-006757002297/p",
+  "vezes": 1,
+  "novo": false,
+  "chave": "600ml borossilicato cafeteira expresso francesa transparente"
+ },
+ {
+  "data": "2026-12-03",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Home",
+  "titulo": "Moedor de Café Home & Co em Cerâmica e Metal Branco para Casa e Cozinha Utilidades",
+  "loja": "WebContinental",
+  "preco": 83.18,
+  "link": "https://www.webcontinental.com.br/moedor-de-cafe-home-e-co-em-ceramica-e-metal-branco-para-cozinha-e-casa-006757000756/p",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe ceramica co home metal moedor"
  }
 ]
