@@ -1140,14 +1140,14 @@
   "chave": "copo estilo fuji japones vidro vidro"
  },
  {
-  "data": "2026-11-27",
+  "data": "2026-12-04",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Bebê",
   "titulo": "Garrafa Térmica para Bebê 280ml Infanti Brina",
   "loja": "Americanas",
-  "preco": 89.9,
+  "preco": 79.0,
   "link": "https://www.americanas.com.br/garrafa-termica-para-bebe-280ml-infanti-brina-8410344/p",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "280ml bebe brina garrafa infanti termica"
  },
@@ -1786,5 +1786,29 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafe ceramica co home metal moedor"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Portátil 51/53/58mm calcadeira de café base de aço inoxidável alça de madeira martelo de pressão durável diy ferramenta de café expresso fazendo",
+  "loja": "AliExpress",
+  "preco": 46.03,
+  "link": "https://pt.aliexpress.com/item/1005010471191209.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm cafe calcadeira portatil"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Distribuidor e compactador de café espresso 2 em 1, tampão de pressão constante com mola e tampa de madeira de nogueira, 51 mm/58 mm para portafiltro ",
+  "loja": "AliExpress",
+  "preco": 109.11,
+  "link": "https://pt.aliexpress.com/item/1005013708172725.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe compactador distribuidor espresso pressao tampao"
  }
 ]
