@@ -1796,7 +1796,7 @@
   "preco": 46.03,
   "link": "https://pt.aliexpress.com/item/1005010471191209.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "51 53 58mm cafe calcadeira portatil"
  },
  {
@@ -1808,7 +1808,55 @@
   "preco": 109.11,
   "link": "https://pt.aliexpress.com/item/1005013708172725.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe compactador distribuidor espresso pressao tampao"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Aço inoxidável café em pó tamper espresso pó agitador distribuidor nivelador wdt ferramentas café mexendo barista acessórios",
+  "loja": "AliExpress",
+  "preco": 5.99,
+  "link": "https://pt.aliexpress.com/item/1005006782845697.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "aco cafe espresso inoxidavel po tamper"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Ferramenta de Distribuição de Espresso, Ferramentas de Mistura de Espresso para Baristas, Misturador de Café Espresso com 10 Agulhas e Suporte",
+  "loja": "AliExpress",
+  "preco": 10.76,
+  "link": "https://pt.aliexpress.com/item/1005013196595076.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "distribuicao espresso espresso ferramenta ferramentas mistura"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual com mós de cerâmica, manivela ajustável, moedor portátil de grãos de café para espresso, prensa francesa e ferramentas para bari",
+  "loja": "AliExpress",
+  "preco": 37.11,
+  "link": "https://pt.aliexpress.com/item/1005013631492656.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe ceramica manivela manual moedor mos"
+ },
+ {
+  "data": "2026-12-04",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "AIRFLOW",
+  "titulo": "Jarra de Leite de Aço Inoxidável AIRFLOW e WPM Co-Branded 450ml/500ml com Boca Redonda para Espumar Leite, Ferramentas de Barista para Latte Art",
+  "loja": "AliExpress",
+  "preco": 238.83,
+  "link": "https://pt.aliexpress.com/item/1005013261051973.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "aco airflow inoxidavel jarra leite wpm"
  }
 ]
