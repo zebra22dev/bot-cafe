@@ -204,14 +204,14 @@
   "chave": "12oz aco espuma jarro leite manual"
  },
  {
-  "data": "2026-11-28",
+  "data": "2026-12-05",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Ferramenta",
   "titulo": "Distribuidor de Café Ferramenta de Distribuição/Nivelador de Espresso com 3 Rampas Anguladas Ajustáveis, Tamper de Palma, Compatível com Porta-Filtros",
   "loja": "AliExpress",
-  "preco": 9.99,
-  "link": "https://pt.aliexpress.com/item/1005012961134020.html",
-  "vezes": 5,
+  "preco": 25.97,
+  "link": "https://pt.aliexpress.com/item/1005012505259683.html",
+  "vezes": 6,
   "novo": false,
   "chave": "cafe distribuicao distribuidor espresso ferramenta nivelador"
  },
@@ -564,14 +564,14 @@
   "chave": "1g 5kg balanca display eletronica portatil"
  },
  {
-  "data": "2026-12-02",
+  "data": "2026-12-05",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Mais",
   "titulo": "Cafeteira Italiana Moka Expresso Inox 300ml Para 6 Xícaras, Café Mais Encorpado, Intenso E Aromático, Preparo Rápido Sem Filtro, Design Clássico,",
   "loja": "Amazon",
-  "preco": 47.4,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-expresso-inox-300ml-para-6-xicaras-cafe-mais-encorpado-intenso-e-aromatico-preparo-rapido-sem-filtro-design-classico-3178276/",
-  "vezes": 3,
+  "preco": 37.99,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-expresso-inox-300ml-para-6-xicaras-cafe-mais-encorpado-intenso-e-aromatico-preparo-rapido-sem-filtro-design-classico-3148836/",
+  "vezes": 4,
   "novo": false,
   "chave": "300ml cafeteira expresso italiana moka xicaras"
  },
@@ -1858,5 +1858,41 @@
   "vezes": 1,
   "novo": false,
   "chave": "aco airflow inoxidavel jarra leite wpm"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Empresas",
+  "titulo": "Máquina de Café Expresso para Empresas com Moedor Integrado Cafeteira Cappuccino 20 B",
+  "loja": "Mercado Livre",
+  "preco": 667.44,
+  "link": "https://www.promobit.com.br/oferta/maquina-de-cafe-expresso-para-empresas-com-moedor-integrado-cafeteira-cappuccino-20-b-3295479/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe empresas expresso integrado maquina moedor"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de leite latte arte antiaderente fácil de usar canecas copo de aço inoxidável corpo reto prateado café creme jarro de espuma de leite",
+  "loja": "AliExpress",
+  "preco": 7.07,
+  "link": "https://pt.aliexpress.com/item/1005009552107090.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "antiaderente arte facil jarra latte leite"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "LED",
+  "titulo": "Balança de café mini para baristas, recarregável, com temporizador, visor LED e alta precisão, ideal para preparar café espresso em casa.",
+  "loja": "AliExpress",
+  "preco": 60.81,
+  "link": "https://pt.aliexpress.com/item/1005013625318499.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "balanca baristas cafe mini recarregavel temporizador"
  }
 ]
