@@ -1868,7 +1868,7 @@
   "preco": 667.44,
   "link": "https://www.promobit.com.br/oferta/maquina-de-cafe-expresso-para-empresas-com-moedor-integrado-cafeteira-cappuccino-20-b-3295479/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe empresas expresso integrado maquina moedor"
  },
  {
@@ -1880,7 +1880,7 @@
   "preco": 7.07,
   "link": "https://pt.aliexpress.com/item/1005009552107090.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "antiaderente arte facil jarra latte leite"
  },
  {
@@ -1892,7 +1892,7 @@
   "preco": 60.81,
   "link": "https://pt.aliexpress.com/item/1005013625318499.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "balanca baristas cafe mini recarregavel temporizador"
  },
  {
@@ -1904,7 +1904,7 @@
   "preco": 7.15,
   "link": "https://pt.aliexpress.com/item/1005011931646885.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "1pc aco agitador cafe espresso inoxidavel"
  },
  {
@@ -1916,7 +1916,7 @@
   "preco": 49.33,
   "link": "https://pt.aliexpress.com/item/1005010479572029.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "1g 3kg balanca cafe mini temporizador"
  },
  {
@@ -1928,7 +1928,19 @@
   "preco": 127.99,
   "link": "https://pt.aliexpress.com/item/1005013663995219.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "bico cafe chaleira infusao longo vidro"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Filtro de café de camada dupla em aço inoxidável 304, suporte reutilizável, filtro de malha para dripper de café para preparo manual, acessórios para ",
+  "loja": "AliExpress",
+  "preco": 26.59,
+  "link": "https://pt.aliexpress.com/item/1005013736953958.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "aco cafe camada dupla filtro inoxidavel"
  }
 ]
