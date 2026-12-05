@@ -696,14 +696,14 @@
   "chave": "12 30ml espumar jarra leite mini"
  },
  {
-  "data": "2026-11-21",
+  "data": "2026-12-05",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Pítia",
   "titulo": "Chaleira Elétrica Inox 2 Litros Jarra Desligamento Automático Aquecimento Rápido Bule Pítia",
   "loja": "Mercado Livre",
   "preco": 40.0,
   "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-inox-2-litros-jarra-desligamento-automatico-aquecimento-rapido-bule-pitia-3237786/",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "automatico chaleira desligamento eletrica jarra litros"
  },
@@ -1894,5 +1894,41 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca baristas cafe mini recarregavel temporizador"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Agitador",
+  "titulo": "1PC Agitador de Café Espresso em Aço Inoxidável com Agulhas, Ferramenta Distribuidora de Pó de Café WDT, Acessórios para Barista, Novo",
+  "loja": "AliExpress",
+  "preco": 7.15,
+  "link": "https://pt.aliexpress.com/item/1005011931646885.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1pc aco agitador cafe espresso inoxidavel"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Mini balança de café com temporizador, 0.1g/3kg, 3 unidades, display lcd de alta precisão, eletrônica, despeje sobre gotejamento, balança de café expr",
+  "loja": "AliExpress",
+  "preco": 49.33,
+  "link": "https://pt.aliexpress.com/item/1005010479572029.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "1g 3kg balanca cafe mini temporizador"
+ },
+ {
+  "data": "2026-12-05",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Chaleira de vidro com bico longo para infusão e café expresso, jarra de leite com filtro para casa, bar e preparo de chá",
+  "loja": "AliExpress",
+  "preco": 127.99,
+  "link": "https://pt.aliexpress.com/item/1005013663995219.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "bico cafe chaleira infusao longo vidro"
  }
 ]
