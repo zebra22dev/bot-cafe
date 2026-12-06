@@ -1140,14 +1140,14 @@
   "chave": "copo estilo fuji japones vidro vidro"
  },
  {
-  "data": "2026-12-04",
+  "data": "2026-12-06",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Bebê",
   "titulo": "Garrafa Térmica para Bebê 280ml Infanti Brina",
   "loja": "Americanas",
-  "preco": 79.0,
+  "preco": 69.0,
   "link": "https://www.americanas.com.br/garrafa-termica-para-bebe-280ml-infanti-brina-8410344/p",
-  "vezes": 2,
+  "vezes": 3,
   "novo": false,
   "chave": "280ml bebe brina garrafa infanti termica"
  },
@@ -1932,27 +1932,27 @@
   "chave": "bico cafe chaleira infusao longo vidro"
  },
  {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Filtro de café de camada dupla em aço inoxidável 304, suporte reutilizável, filtro de malha para dripper de café para preparo manual, acessórios para ",
   "loja": "AliExpress",
-  "preco": 26.59,
+  "preco": 18.89,
   "link": "https://pt.aliexpress.com/item/1005013736953958.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "aco cafe camada dupla filtro inoxidavel"
  },
  {
-  "data": "2026-12-05",
+  "data": "2026-12-06",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Tritan",
   "titulo": "Suporte para papel de filtro, anel para prensa de café em Tritan resistente ao calor, auxiliar para preparo manual, acessório doméstico para café",
   "loja": "AliExpress",
-  "preco": 53.99,
+  "preco": 38.39,
   "link": "https://pt.aliexpress.com/item/1005013739385837.html",
-  "vezes": 1,
-  "novo": true,
+  "vezes": 2,
+  "novo": false,
   "chave": "anel cafe filtro papel prensa suporte"
  },
  {
@@ -1964,7 +1964,31 @@
   "preco": 439.99,
   "link": "https://www.webcontinental.com.br/conjunto-de-cozinha-com-chaleira---our-generation-006500001222/p",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "chaleira conjunto cozinha generation our"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Nórdica",
+  "titulo": "Garrafa Térmica Nórdica 1L Preta Café Quente",
+  "loja": "Amazon",
+  "preco": 24.9,
+  "link": "https://www.promobit.com.br/oferta/garrafa-termica-nordica-1l-preta-cafe-quente-3297924/",
+  "vezes": 1,
+  "novo": false,
+  "chave": "1l cafe garrafa nordica quente termica"
+ },
+ {
+  "data": "2026-12-06",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cozinha",
+  "titulo": "Balança de Cozinha Digital, Mini Bolso, Precisão, Jóias, Eletrônico, Equilíbrio, Alimentos, Peso, Ouro, Alimentos, Escala, Cozinha",
+  "loja": "AliExpress",
+  "preco": 31.38,
+  "link": "https://pt.aliexpress.com/item/1005007456695497.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "balanca bolso cozinha digital mini precisao"
  }
 ]
