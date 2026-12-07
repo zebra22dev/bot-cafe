@@ -2000,7 +2000,7 @@
   "preco": 25.59,
   "link": "https://pt.aliexpress.com/item/1005013744700325.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe compactador es601 espresso maquina tapete"
  },
  {
@@ -2012,7 +2012,7 @@
   "preco": 22.79,
   "link": "https://pt.aliexpress.com/item/1005013306747043.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "balanca balanca cozinha cozinha digital funcao"
  },
  {
@@ -2024,7 +2024,79 @@
   "preco": 49.0,
   "link": "https://vinnicoffee.com.br/produtos/cappuccino-com-canela-vinni-coffee-1kg/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "1kg canela cappuccino coffee vinni"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "💥 Copo Térmico Inox Garrafa Café Com Display Digital Temperatura",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 32.0,
+  "link": "https://meli.la/1wZyFEW",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe copo digital display garrafa termico"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramentas",
+  "titulo": "Ferramentas de distribuição de café WDT, agitador de café expresso para baristas, agitador de café expresso com 7 agulhas de 0,35 mm, acessório para c",
+  "loja": "AliExpress",
+  "preco": 5.99,
+  "link": "https://pt.aliexpress.com/item/1005013466159415.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "agitador cafe cafe distribuicao ferramentas wdt"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Magnético",
+  "titulo": "Distribuidor de Café Magnético Rotativo 51/58MM com Sucção Magnética, Ferramenta Portátil Ajustável para Mexer Café",
+  "loja": "AliExpress",
+  "preco": 43.9,
+  "link": "https://pt.aliexpress.com/item/1005012733545657.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "51 58mm cafe distribuidor magnetico rotativo"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "180ml alça de madeira copo de medição de café expresso de vidro copo de extração de café com escala resistência de alta temperatura jarro de leite med",
+  "loja": "AliExpress",
+  "preco": 9.63,
+  "link": "https://pt.aliexpress.com/item/1005007540276092.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "180ml alca cafe copo madeira medicao"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Eletrônica",
+  "titulo": "Balança Eletrônica Inteligente de Café, Alta Precisão, Cronometragem Digital, LCD, Medição, Peso para Cozinha, 3kg, 0.1g",
+  "loja": "AliExpress",
+  "preco": 53.99,
+  "link": "https://pt.aliexpress.com/item/1005007138063561.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "alta balanca cafe eletronica inteligente precisao"
+ },
+ {
+  "data": "2026-12-07",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Conjunto de cafeteira de fermentação fria com filtro, gotejador de vidro, cafeteira iced, alta qualidade, acessórios especializados para barista, café",
+  "loja": "AliExpress",
+  "preco": 265.96,
+  "link": "https://pt.aliexpress.com/item/1005009497682169.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafeteira conjunto fermentacao filtro fria gotejador"
  }
 ]
