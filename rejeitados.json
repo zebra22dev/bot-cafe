@@ -2076,14 +2076,14 @@
   "chave": "180ml alca cafe copo madeira medicao"
  },
  {
-  "data": "2026-12-07",
+  "data": "2026-12-08",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Eletrônica",
   "titulo": "Balança Eletrônica Inteligente de Café, Alta Precisão, Cronometragem Digital, LCD, Medição, Peso para Cozinha, 3kg, 0.1g",
   "loja": "AliExpress",
-  "preco": 53.99,
-  "link": "https://pt.aliexpress.com/item/1005007138063561.html",
-  "vezes": 1,
+  "preco": 51.95,
+  "link": "https://pt.aliexpress.com/item/1005013111002472.html",
+  "vezes": 2,
   "novo": false,
   "chave": "alta balanca cafe eletronica inteligente precisao"
  },
@@ -2098,5 +2098,77 @@
   "vezes": 1,
   "novo": false,
   "chave": "cafeteira conjunto fermentacao filtro fria gotejador"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Ferramenta",
+  "titulo": "Ferramenta de Agitar Café em Pó, Distribuição Espresso, Ferramenta WDT, Filtro Portátil, 21 Agulhas, 51mm, 54mm, 58mm",
+  "loja": "AliExpress",
+  "preco": 44.63,
+  "link": "https://pt.aliexpress.com/item/1005005914222316.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "agitar cafe distribuicao espresso ferramenta po"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Jarra de espuma de leite de 12/20 onças com display de temperatura, jarra de espuma de leite de aço inoxidável, copo para latte art barista",
+  "loja": "AliExpress",
+  "preco": 23.65,
+  "link": "https://pt.aliexpress.com/item/1005006592388954.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "12 20 espuma jarra leite oncas"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Balança digital de cozinha, aço inoxidável, lcd, eletrônica, alimentos, joias, café, cozimento, ferramentas de cozinha portáteis, 5kg/10kg/1g",
+  "loja": "AliExpress",
+  "preco": 59.92,
+  "link": "https://pt.aliexpress.com/item/1005010120596976.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco balanca cozinha digital inoxidavel lcd"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Alta",
+  "titulo": "Balança Digital de Café de Alta Precisão com Timer, Tela LED, Recarregável via USB, 3kg 0.1g, Balança de Cozinha Precisa para Espresso, Suporta g e Oz",
+  "loja": "AliExpress",
+  "preco": 38.51,
+  "link": "https://pt.aliexpress.com/item/1005007010062101.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alta balanca cafe digital precisao timer"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Eletrônica",
+  "titulo": "Balança Digital Eletrônica Portátil Mini de 5KG/1G para Cozinha, Balança de Alimentos com Display LCD, Ferramenta de Medição para Acessórios de Cozinh",
+  "loja": "AliExpress",
+  "preco": 11.99,
+  "link": "https://pt.aliexpress.com/item/1005008667601127.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "5kg balanca digital eletronica mini portatil"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Pacote",
+  "titulo": "Pacote de assalto tático estilingue mochila à prova dwaterproof água edc saco para caminhadas ao ar livre acampamento caça trekking viajar",
+  "loja": "AliExpress",
+  "preco": 35.51,
+  "link": "https://pt.aliexpress.com/item/1005013266358009.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "assalto estilingue mochila pacote prova tatico"
  }
 ]
