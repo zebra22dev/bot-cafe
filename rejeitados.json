@@ -1572,14 +1572,14 @@
   "chave": "cafe cappuccino koro maquina usada"
  },
  {
-  "data": "2026-11-30",
+  "data": "2026-12-08",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Medidor",
   "titulo": "Copo Medidor de Vidro para Espresso YWDL 120ml com Cabo de Madeira, Jarra Hexagonal para Leite, Suprimentos para Café, Copo para Molho, Jarra de Servi",
   "loja": "AliExpress",
-  "preco": 22.9,
+  "preco": 8.99,
   "link": "https://pt.aliexpress.com/item/1005006689479688.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "120ml copo espresso medidor vidro ywdl"
  },
@@ -2108,7 +2108,7 @@
   "preco": 44.63,
   "link": "https://pt.aliexpress.com/item/1005005914222316.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "agitar cafe distribuicao espresso ferramenta po"
  },
  {
@@ -2120,7 +2120,7 @@
   "preco": 23.65,
   "link": "https://pt.aliexpress.com/item/1005006592388954.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "12 20 espuma jarra leite oncas"
  },
  {
@@ -2132,7 +2132,7 @@
   "preco": 59.92,
   "link": "https://pt.aliexpress.com/item/1005010120596976.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "aco balanca cozinha digital inoxidavel lcd"
  },
  {
@@ -2144,7 +2144,7 @@
   "preco": 38.51,
   "link": "https://pt.aliexpress.com/item/1005007010062101.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "alta balanca cafe digital precisao timer"
  },
  {
@@ -2156,7 +2156,7 @@
   "preco": 11.99,
   "link": "https://pt.aliexpress.com/item/1005008667601127.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "5kg balanca digital eletronica mini portatil"
  },
  {
@@ -2168,7 +2168,43 @@
   "preco": 35.51,
   "link": "https://pt.aliexpress.com/item/1005013266358009.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "assalto estilingue mochila pacote prova tatico"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Moedor de café manual profissional, atualização de corpo totalmente metálico, design antiderrapante, moedor portátil, rebarba dentro",
+  "loja": "AliExpress",
+  "preco": 114.48,
+  "link": "https://pt.aliexpress.com/item/1005006731698567.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "atualizacao cafe corpo manual moedor profissional"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Balança de cozinha digital eletrônica balança de café portátil com temporizador alta precisão 5kg 0.1g lcd balanças eletrônicas de gotejamento",
+  "loja": "AliExpress",
+  "preco": 38.99,
+  "link": "https://pt.aliexpress.com/item/1005006749734056.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "balanca balanca cafe cozinha digital eletronica"
+ },
+ {
+  "data": "2026-12-08",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "400ml 600ml pote de compartilhamento de café de vidro diamante jarra de vidro expresso pote de café, derramar sobre filtro de café chaleira acessórios",
+  "loja": "AliExpress",
+  "preco": 38.25,
+  "link": "https://pt.aliexpress.com/item/1005008691817166.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "400ml 600ml cafe compartilhamento pote vidro"
  }
 ]
