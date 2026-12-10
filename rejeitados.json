@@ -1488,14 +1488,14 @@
   "chave": "100 150 cafe espuma jarra leite"
  },
  {
-  "data": "2026-11-28",
+  "data": "2026-12-10",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Tela",
   "titulo": "Filtro Tela de disco de café de aço inoxidável 304, filtro de café expresso reutilizável 51 53 58mm malha para portátil, acessórios de barista, 1 peça",
   "loja": "AliExpress",
-  "preco": 15.45,
+  "preco": 10.17,
   "link": "https://pt.aliexpress.com/item/1005009943217786.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "aco cafe disco filtro inoxidavel tela"
  },
@@ -2216,7 +2216,7 @@
   "preco": 34.32,
   "link": "https://pt.aliexpress.com/item/1005005250848199.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "aco cafeteira gianxi gooseneck inoxidavel pendurado"
  },
  {
@@ -2228,7 +2228,7 @@
   "preco": 80.29,
   "link": "https://pt.aliexpress.com/item/1005012521493932.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "linha linha nova pe pesca trancada"
  },
  {
@@ -2240,7 +2240,19 @@
   "preco": 29.9,
   "link": "https://pt.aliexpress.com/item/1005012678194514.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "360 600ml aco cafeteira francesa inoxidavel"
+ },
+ {
+  "data": "2026-12-10",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "JUSTINLAU",
+  "titulo": "JUSTINLAU Balança Digital de Café de Alta Precisão 0.1g, Copo Medidor à Prova d'Água para Grãos de Café e Líquidos",
+  "loja": "AliExpress",
+  "preco": 88.9,
+  "link": "https://pt.aliexpress.com/item/1005012799552413.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "alta balanca cafe digital justinlau precisao"
  }
 ]
