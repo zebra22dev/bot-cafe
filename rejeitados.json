@@ -1200,14 +1200,14 @@
   "chave": "barista borosilicato despeje espresso transparente vidro"
  },
  {
-  "data": "2026-11-27",
+  "data": "2026-12-13",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Alumínio",
   "titulo": "Cafeteira Italiana Moka de Alumínio Mimo Style, 300ml, 6 Cafézinhos | Com Alça, Café",
   "loja": "Amazon",
   "preco": 35.17,
   "link": "https://www.promobit.com.br/oferta/cafeteira-italiana-moka-de-aluminio-mimo-style-300ml-6-cafezinhos-com-alca-cafe-3267856/",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "aluminio cafeteira italiana mimo moka style"
  },
@@ -2278,5 +2278,17 @@
   "vezes": 1,
   "novo": false,
   "chave": "3d anycubic filamento impressora kg petg"
+ },
+ {
+  "data": "2026-12-13",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Tapete",
+  "titulo": "Conjunto de 51/53/58mm de Tamper e Distribuidor de Café para Espresso com Tapete de Compactação e Escova de Limpeza, Ferramentas Niveladoras Profissio",
+  "loja": "AliExpress",
+  "preco": 34.39,
+  "link": "https://pt.aliexpress.com/item/1005013649965910.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm conjunto distribuidor tamper"
  }
 ]
