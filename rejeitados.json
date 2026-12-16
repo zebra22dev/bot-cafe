@@ -720,14 +720,14 @@
   "chave": "51 53 58mm cafe calcadeira peca"
  },
  {
-  "data": "2026-11-21",
+  "data": "2026-12-16",
   "motivo": "marca não reconhecida",
   "possivel_marca": "",
   "titulo": "Moedor de café manual portátil, em aço inoxidável, com rebarbas de cerâmica, configurações ajustáveis, ferramentas portáteis de manivela",
   "loja": "AliExpress",
-  "preco": 48.51,
+  "preco": 37.26,
   "link": "https://pt.aliexpress.com/item/1005010527619037.html",
-  "vezes": 1,
+  "vezes": 2,
   "novo": false,
   "chave": "aco cafe inoxidavel manual moedor portatil"
  },
@@ -2302,5 +2302,53 @@
   "vezes": 1,
   "novo": false,
   "chave": "1000w 8l aquecimento chaleira eletrica rapido"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "LYOR",
+  "titulo": "💥 LYOR Garrafa Térmica de Aço Inox Explorer Azul 650ml",
+  "loja": "Telegram @ofertasdodia",
+  "preco": 32.0,
+  "link": "https://link.amazon/B0bnVcq8z",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco azul explorer garrafa lyor termica"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Mini moedor de grãos de café manual configurações ajustáveis ultra-portátil cônico rebarba moedor de café para fermentação fria acampamento uso domést",
+  "loja": "AliExpress",
+  "preco": 27.03,
+  "link": "https://pt.aliexpress.com/item/1005009879088699.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe configuracoes graos manual mini moedor"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "MHW-3BOMBR",
+  "titulo": "Balança de café expresso inteligente MHW-3BOMBR com temporizador profissional despeje sobre balança de café por gotejamento acessórios para barista do",
+  "loja": "AliExpress",
+  "preco": 369.99,
+  "link": "https://pt.aliexpress.com/item/1005009302059704.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "3bombr balanca cafe expresso inteligente mhw"
+ },
+ {
+  "data": "2026-12-16",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Presente",
+  "titulo": "Presente de Natal DIY, Filamento PLA Luminoso para Impressora 3D 1,75 mm, Carretel de 200 g (0,44 L), Brilha no Escuro com Luz UV",
+  "loja": "AliExpress",
+  "preco": 50.99,
+  "link": "https://pt.aliexpress.com/item/1005012655730149.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "diy filamento luminoso natal pla presente"
  }
 ]
