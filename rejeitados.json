@@ -2362,5 +2362,53 @@
   "vezes": 1,
   "novo": true,
   "chave": "balanca copo espuma home jarro leite"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Good&go",
+  "titulo": "Chaleira Elétrica Good&go 42cha1002000 2l Prata",
+  "loja": "Mercado Livre",
+  "preco": 42.09,
+  "link": "https://www.promobit.com.br/oferta/chaleira-eletrica-goodgo-42cha1002000-2l-prata-3337733/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "2l 42cha1002000 chaleira eletrica go good"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Cinza",
+  "titulo": "Maquina Cafe Expresso Portatil 3 Em 1 Eletrica Capsulas Cinza",
+  "loja": "Mercado Livre",
+  "preco": 189.0,
+  "link": "https://www.promobit.com.br/oferta/maquina-cafe-expresso-portatil-3-em-1-eletrica-capsulas-cinza-3334627/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe capsulas eletrica expresso maquina portatil"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Espumar",
+  "titulo": "Jarra de Aço Inoxidável para Espumar Leite Latte Art 350ml 600ml 1000ml com Alça Ergonômica para Preparo de Café em Casa",
+  "loja": "AliExpress",
+  "preco": 23.66,
+  "link": "https://pt.aliexpress.com/item/1005012421176618.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "aco espumar inoxidavel jarra latte leite"
+ },
+ {
+  "data": "2026-12-18",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Mini jarro de leite cerâmico 50/100/220ml, jarros de creme de café expresso, copo de molho de cozinha, jarro de servir branco, resistente ao calor, co",
+  "loja": "AliExpress",
+  "preco": 30.29,
+  "link": "https://pt.aliexpress.com/item/1005006635874604.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "100 50 ceramico jarro leite mini"
  }
 ]
