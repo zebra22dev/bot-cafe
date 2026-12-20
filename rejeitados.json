@@ -2458,5 +2458,113 @@
   "vezes": 1,
   "novo": false,
   "chave": "aco chaleira chaleira compacta eletrica inoxidavel"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Máquina De Café Expresso Portátil 3 Em 1 (branca)",
+  "loja": "Amazon",
+  "preco": 178.0,
+  "link": "https://www.promobit.com.br/oferta/maquina-de-cafe-expresso-portatil-3-em-1-branca-3343471/",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe expresso maquina portatil"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Bourbon Amarelo (10201) em Grãos 250g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-bourbon-amarelo-10201-em-graos-250-g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10201 amarelo bourbon cafe especial graos"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Arara (10429) em Grãos 250 G",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-arara-10429-em-graos-250-g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10429 250 arara cafe especial graos"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Catucai Amarelo (10184) em Grãos 250 g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-catucai-amarelo-10184-em-graos-250-g-1nrft/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "10184 amarelo cafe catucai especial graos"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Gourmet",
+  "titulo": "Café Gourmet Moído Com Cardamomo 250g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-gourmet-moido-com-cardamomo-250g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "250g cafe cardamomo gourmet moido"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Especial",
+  "titulo": "Café Especial Blend do Mestre em Grãos 250g",
+  "loja": "Vinni Coffee",
+  "preco": 39.0,
+  "link": "https://vinnicoffee.com.br/produtos/cafe-especial-blend-do-mestre-em-graos-250g/?entry_path=category",
+  "vezes": 1,
+  "novo": true,
+  "chave": "250g blend cafe especial graos mestre"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "ESP",
+  "titulo": "Balança de café ESP com alimentação USB, capacidade de 5 kg/0,1 g, alta precisão, balança digital com base de silicone antiderrapante para uso domésti",
+  "loja": "AliExpress",
+  "preco": 60.06,
+  "link": "https://pt.aliexpress.com/item/1005013748357480.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "alimentacao balanca cafe capacidade esp usb"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Peças",
+  "titulo": "1/2 Peças Jarra de Vidro para Café com Camada de Madeira Resistente ao Calor, Jarra para Café Coado, Infusor de Chá, Decantador de Café, Servidor de C",
+  "loja": "AliExpress",
+  "preco": 27.99,
+  "link": "https://pt.aliexpress.com/item/1005012926799392.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "cafe camada jarra madeira pecas vidro"
+ },
+ {
+  "data": "2026-12-20",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "April",
+  "titulo": "Jarra de café de vidro transparente April 500 ml com alça e tampa, resistente ao calor, para uso doméstico, no escritório e por baristas",
+  "loja": "AliExpress",
+  "preco": 243.99,
+  "link": "https://pt.aliexpress.com/item/1005013707252773.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "500 april cafe jarra transparente vidro"
  }
 ]
