@@ -2566,5 +2566,29 @@
   "vezes": 1,
   "novo": true,
   "chave": "500 april cafe jarra transparente vidro"
+ },
+ {
+  "data": "2026-12-21",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Compactador",
+  "titulo": "Distribuidor e Compactador de Café 51/53/58mm, Nivelador de Café de Cabeça Dupla, Profundidade Ajustável - Compactadores de Espresso Angulares e Plano",
+  "loja": "AliExpress",
+  "preco": 42.96,
+  "link": "https://pt.aliexpress.com/item/1005012575976691.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51 53 58mm cafe compactador distribuidor"
+ },
+ {
+  "data": "2026-12-21",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Barista",
+  "titulo": "Prensa de Café Portátil 51mm 53mm 58mm para Barista com Base Plana e Cabo de Madeira, Ferramentas de Cozinha para Casa",
+  "loja": "AliExpress",
+  "preco": 29.49,
+  "link": "https://pt.aliexpress.com/item/1005010806142755.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "51mm 53mm 58mm cafe portatil prensa"
  }
 ]
