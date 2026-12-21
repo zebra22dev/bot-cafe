@@ -2468,7 +2468,7 @@
   "preco": 178.0,
   "link": "https://www.promobit.com.br/oferta/maquina-de-cafe-expresso-portatil-3-em-1-branca-3343471/",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe expresso maquina portatil"
  },
  {
@@ -2480,7 +2480,7 @@
   "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-especial-bourbon-amarelo-10201-em-graos-250-g/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "10201 amarelo bourbon cafe especial graos"
  },
  {
@@ -2492,7 +2492,7 @@
   "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-especial-arara-10429-em-graos-250-g/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "10429 250 arara cafe especial graos"
  },
  {
@@ -2504,7 +2504,7 @@
   "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-especial-catucai-amarelo-10184-em-graos-250-g-1nrft/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "10184 amarelo cafe catucai especial graos"
  },
  {
@@ -2516,7 +2516,7 @@
   "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-gourmet-moido-com-cardamomo-250g/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "250g cafe cardamomo gourmet moido"
  },
  {
@@ -2528,7 +2528,7 @@
   "preco": 39.0,
   "link": "https://vinnicoffee.com.br/produtos/cafe-especial-blend-do-mestre-em-graos-250g/?entry_path=category",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "250g blend cafe especial graos mestre"
  },
  {
@@ -2540,7 +2540,7 @@
   "preco": 60.06,
   "link": "https://pt.aliexpress.com/item/1005013748357480.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "alimentacao balanca cafe capacidade esp usb"
  },
  {
@@ -2552,7 +2552,7 @@
   "preco": 27.99,
   "link": "https://pt.aliexpress.com/item/1005012926799392.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe camada jarra madeira pecas vidro"
  },
  {
@@ -2564,7 +2564,7 @@
   "preco": 243.99,
   "link": "https://pt.aliexpress.com/item/1005013707252773.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "500 april cafe jarra transparente vidro"
  },
  {
@@ -2576,7 +2576,7 @@
   "preco": 42.96,
   "link": "https://pt.aliexpress.com/item/1005012575976691.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "51 53 58mm cafe compactador distribuidor"
  },
  {
@@ -2588,7 +2588,7 @@
   "preco": 29.49,
   "link": "https://pt.aliexpress.com/item/1005010806142755.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "51mm 53mm 58mm cafe portatil prensa"
  }
 ]
