@@ -1584,14 +1584,14 @@
   "chave": "120ml copo espresso medidor vidro ywdl"
  },
  {
-  "data": "2026-11-30",
+  "data": "2026-12-23",
   "motivo": "marca não reconhecida",
   "possivel_marca": "Lungo",
   "titulo": "Cafeteira Elétrica Cápsulas Espresso e Lungo 110V 1400W Automática Compacta IDALI LIFE",
   "loja": "Shopee",
-  "preco": 280.0,
-  "link": "https://www.promobit.com.br/oferta/cafeteira-eletrica-capsulas-espresso-e-lungo-110v-1400w-automatica-compacta-idali-life-3278338/",
-  "vezes": 1,
+  "preco": 311.0,
+  "link": "https://s.shopee.com.br/9pgsBib65Y",
+  "vezes": 2,
   "novo": false,
   "chave": "1400w cafeteira capsulas eletrica espresso lungo"
  },
@@ -2626,5 +2626,17 @@
   "vezes": 1,
   "novo": true,
   "chave": "agua chaleira eletrica ganso pescoco verter"
+ },
+ {
+  "data": "2026-12-23",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Leite barista Copo para espuma de leite com bico de aço inoxidável e escala 420 ml para latte art de café acessórios para barista",
+  "loja": "AliExpress",
+  "preco": 43.19,
+  "link": "https://pt.aliexpress.com/item/1005013841243875.html",
+  "vezes": 1,
+  "novo": true,
+  "chave": "barista bico copo espuma leite leite"
  }
 ]
