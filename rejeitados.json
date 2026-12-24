@@ -2648,7 +2648,43 @@
   "preco": 15.0,
   "link": "https://link.amazon/B078f6Baj",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe evite mao na posto reuniao"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "",
+  "titulo": "Leite Jarra de 450 ml para espumar leite e café em aço inoxidável 304 com escala precisa utensílio profissional de alta qualidade para baristas de caf",
+  "loja": "AliExpress",
+  "preco": 27.69,
+  "link": "https://pt.aliexpress.com/item/1005013835943884.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "450 espumar jarra leite leite ml"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Timer",
+  "titulo": "Balança Digital de Café com Timer LCD 3kg/0.1g Balança Eletrônica de Cozinha para Medição de Café e Panificação",
+  "loja": "AliExpress",
+  "preco": 52.38,
+  "link": "https://pt.aliexpress.com/item/1005013156365909.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "3kg balanca cafe digital lcd timer"
+ },
+ {
+  "data": "2026-12-24",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Leeseph",
+  "titulo": "Leeseph Glass Coffee Server para Despeje o Café, Chá Vertical Listrado, Cofre para microondas, Corpo de vidro impermeável, 400ml 600ml",
+  "loja": "AliExpress",
+  "preco": 27.15,
+  "link": "https://pt.aliexpress.com/item/1005006068039887.html",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafe coffee despeje glass leeseph server"
  }
 ]
