@@ -2816,7 +2816,7 @@
   "preco": 200.0,
   "link": "https://link.amazon/B0bUzSCRC",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "28 cafe configuracoes eletrico moagem moedor"
  },
  {
@@ -2828,7 +2828,7 @@
   "preco": 31.05,
   "link": "https://pt.aliexpress.com/item/1005010376291920.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "espresso ferramenta htmck portatil retratil wdt"
  },
  {
@@ -2840,7 +2840,7 @@
   "preco": 23.48,
   "link": "https://pt.aliexpress.com/item/1005013835943884.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "450 cafe espumar jarra leite ml"
  }
 ]
