@@ -2852,7 +2852,7 @@
   "preco": 30.69,
   "link": "https://pt.aliexpress.com/item/1005013852028601.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "304 aco cafe compactador distribuidor inoxidavel"
  },
  {
@@ -2864,7 +2864,7 @@
   "preco": 17.66,
   "link": "https://pt.aliexpress.com/item/1005010759323990.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "antiderrapante base cafe silicone suporte tamper"
  },
  {
@@ -2876,7 +2876,19 @@
   "preco": 25.75,
   "link": "https://pt.aliexpress.com/item/1005009916238382.html",
   "vezes": 1,
-  "novo": true,
+  "novo": false,
   "chave": "cafe deteccao espuma jarro leite remendo"
+ },
+ {
+  "data": "2027-01-02",
+  "motivo": "marca não reconhecida",
+  "possivel_marca": "Display",
+  "titulo": "Cafeteira Portátil Elétrica Display Digital Cápsulas E Pó Cinza-escuro",
+  "loja": "Mercado Livre",
+  "preco": 199.0,
+  "link": "https://www.promobit.com.br/oferta/cafeteira-portatil-eletrica-display-digital-capsulas-e-po-cinza-escuro-3369534/",
+  "vezes": 1,
+  "novo": false,
+  "chave": "cafeteira capsulas digital display eletrica portatil"
  }
 ]
